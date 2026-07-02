@@ -1,1 +1,1 @@
-web: gunicorn ckn_graph_gui:server
+web: gunicorn app:server
