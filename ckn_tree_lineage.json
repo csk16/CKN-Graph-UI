@@ -1,0 +1,3167 @@
+{
+  "layer_labels": {
+    "0": "Zygote",
+    "1": "Germ Layer",
+    "2": "Embryologic Tissue",
+    "3": "Organ / Regional Lineage",
+    "4": "Adult Cell Lineage",
+    "5": "Adult Cell Type"
+  },
+  "nodes": {
+    "root": {
+      "label": "Zygote",
+      "type": "root",
+      "layer": "root"
+    },
+    "germ_ectoderm": {
+      "label": "Ectoderm",
+      "type": "germ_layer"
+    },
+    "germ_mesoderm": {
+      "label": "Mesoderm",
+      "type": "germ_layer"
+    },
+    "germ_endoderm": {
+      "label": "Endoderm",
+      "type": "germ_layer"
+    },
+    "sublineage_mesoderm__mesenchymal_mesoderm": {
+      "label": "Mesenchymal mesoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage": {
+      "label": "Stromal and serosal lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells": {
+      "label": "Mesenchymal support cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_adipocyte": {
+      "label": "Adipocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "adipocyte",
+        "subcutaneous_adipocyte"
+      ],
+      "merged_source_labels": [
+        "Adipocyte"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_mesoderm__intermediate_coelomic_mesoderm": {
+      "label": "Intermediate / coelomic mesoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__intermediate_coelomic_mesoderm__adrenocortical_lineage": {
+      "label": "Adrenocortical lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__intermediate_coelomic_mesoderm__adrenocortical_lineage__steroidogenic_endocrine_cells": {
+      "label": "Steroidogenic endocrine cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_adrenocortical_cell": {
+      "label": "Adrenocortical cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "zona_fasciculata_cell",
+        "zona_glomerulosa_cell",
+        "zona_reticularis_cell"
+      ],
+      "merged_source_labels": [
+        "Zona fasciculata cell",
+        "Zona glomerulosa cell",
+        "Zona reticularis cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_endoderm__foregut_endoderm": {
+      "label": "Foregut endoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage": {
+      "label": "Respiratory epithelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage__airway_and_alveolar_epithelial_cells": {
+      "label": "Airway and alveolar epithelial cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_airway_basal_cell": {
+      "label": "Airway basal cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "basal_airway_cell"
+      ],
+      "merged_source_labels": [
+        "Basal airway basal cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_ectoderm__neuroectoderm": {
+      "label": "Neuroectoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage": {
+      "label": "Central nervous system lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons": {
+      "label": "CNS neurons",
+      "type": "adult_cell_lineage"
+    },
+    "cell_alpha_motor_neuron": {
+      "label": "Alpha motor neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "alpha_motor_neuron"
+      ],
+      "merged_source_labels": [
+        "Alpha motor neuron"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_mesoderm__hemogenic_mesoderm": {
+      "label": "Hemogenic mesoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage": {
+      "label": "Hematopoietic lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells": {
+      "label": "Blood and immune cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_alveolar_macrophage": {
+      "label": "Alveolar macrophage",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "alveolar_macrophage"
+      ],
+      "merged_source_labels": [
+        "Alveolar macrophage"
+      ],
+      "deduplicated": true
+    },
+    "cell_alveolar_type_i_cell": {
+      "label": "Alveolar type I cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "type_i_pneumocyte"
+      ],
+      "merged_source_labels": [
+        "Type I pneumocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_alveolar_type_ii_cell": {
+      "label": "Alveolar type II cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "type_ii_pneumocyte"
+      ],
+      "merged_source_labels": [
+        "Type II pneumocyte"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_ectoderm__surface_ectoderm": {
+      "label": "Surface ectoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_ectoderm__surface_ectoderm__oral_ectoderm_rathke_pouch_lineage": {
+      "label": "Oral ectoderm / Rathke pouch lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_ectoderm__surface_ectoderm__oral_ectoderm_rathke_pouch_lineage__anterior_pituitary_endocrine_cells": {
+      "label": "Anterior pituitary endocrine cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_anterior_pituitary_endocrine_cell": {
+      "label": "Anterior pituitary endocrine cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "corticotroph",
+        "gonadotroph",
+        "lactotroph",
+        "somatotroph",
+        "thyrotroph"
+      ],
+      "merged_source_labels": [
+        "Corticotroph",
+        "Gonadotroph",
+        "Lactotroph",
+        "Somatotroph",
+        "Thyrotroph"
+      ],
+      "deduplicated": true
+    },
+    "tissue_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage": {
+      "label": "Epidermal and adnexal lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage__skin_epithelial_adnexal_cells": {
+      "label": "Skin epithelial/adnexal cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_apocrine_gland_cell": {
+      "label": "Apocrine gland cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "apocrine_secretory_cell"
+      ],
+      "merged_source_labels": [
+        "Apocrine secretory cell"
+      ],
+      "deduplicated": true
+    },
+    "tissue_lineage_ectoderm__neuroectoderm__central_nervous_system_epithelial_meningeal_lineage": {
+      "label": "Central nervous system epithelial/meningeal lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_epithelial_meningeal_lineage__cns_support_epithelia": {
+      "label": "CNS support epithelia",
+      "type": "adult_cell_lineage"
+    },
+    "cell_arachnoid_barrier_cell": {
+      "label": "Arachnoid barrier cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "arachnoid_barrier_cell"
+      ],
+      "merged_source_labels": [
+        "Arachnoid barrier cell"
+      ],
+      "deduplicated": true
+    },
+    "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_glia": {
+      "label": "CNS glia",
+      "type": "adult_cell_lineage"
+    },
+    "cell_astrocyte": {
+      "label": "Astrocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "astrocyte",
+        "astrocyte_white_matter",
+        "spinal_astrocyte"
+      ],
+      "merged_source_labels": [
+        "Astrocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_b_cell": {
+      "label": "B cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "b_cell_spleen",
+        "b_lymphocyte",
+        "germinal_center_b_cell",
+        "lung_b_cell",
+        "malt_b_cell",
+        "naive_b_cell",
+        "tonsillar_b_cell"
+      ],
+      "merged_source_labels": [
+        "B cell",
+        "B lymphocyte",
+        "Germinal center B cell",
+        "Naive B cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_basal_cell": {
+      "label": "Basal cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "basal_cell_epididymis",
+        "basal_cell_prostate"
+      ],
+      "merged_source_labels": [
+        "Basal cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_basophil": {
+      "label": "Basophil",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "basophil"
+      ],
+      "merged_source_labels": [
+        "Basophil"
+      ],
+      "deduplicated": true
+    },
+    "cell_bergmann_glia": {
+      "label": "Bergmann glia",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "bergmann_glia"
+      ],
+      "merged_source_labels": [
+        "Bergmann glia"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_mesoderm__paraxial_mesoderm": {
+      "label": "Paraxial mesoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage": {
+      "label": "Skeletal connective tissue lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells": {
+      "label": "Bone, cartilage, and tendon cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_bone_lining_cell": {
+      "label": "Bone lining cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "bone_lining_cell"
+      ],
+      "merged_source_labels": [
+        "Bone lining cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_ca_pyramidal_neuron": {
+      "label": "CA pyramidal neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "ca_pyramidal_neuron"
+      ],
+      "merged_source_labels": [
+        "CA pyramidal neuron"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_mesoderm__lateral_plate_mesoderm": {
+      "label": "Lateral plate mesoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage": {
+      "label": "Cardiac lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage__cardiac_cells": {
+      "label": "Cardiac cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_cardiac_conduction_cell": {
+      "label": "Cardiac conduction cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "pacemaker_cell",
+        "purkinje_fiber_cell"
+      ],
+      "merged_source_labels": [
+        "Pacemaker cell",
+        "Purkinje fiber cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_cardiac_fibroblast": {
+      "label": "Cardiac fibroblast",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "cardiac_fibroblast"
+      ],
+      "merged_source_labels": [
+        "Cardiac fibroblast"
+      ],
+      "deduplicated": true
+    },
+    "cell_cardiomyocyte": {
+      "label": "Cardiomyocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "atrial_cardiomyocyte",
+        "ventricular_cardiomyocyte"
+      ],
+      "merged_source_labels": [
+        "Atrial cardiomyocyte",
+        "Ventricular cardiomyocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_cerebellar_granule_neuron": {
+      "label": "Cerebellar granule neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "granule_neuron_cerebellum"
+      ],
+      "merged_source_labels": [
+        "Cerebellar granule neuron"
+      ],
+      "deduplicated": true
+    },
+    "tissue_lineage_endoderm__foregut_endoderm__hepatobiliary_epithelial_lineage": {
+      "label": "Hepatobiliary epithelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__foregut_endoderm__hepatobiliary_epithelial_lineage__liver_and_biliary_epithelial_cells": {
+      "label": "Liver and biliary epithelial cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_cholangiocyte": {
+      "label": "Cholangiocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "cholangiocyte"
+      ],
+      "merged_source_labels": [
+        "Cholangiocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_chondrocyte": {
+      "label": "Chondrocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "articular_chondrocyte",
+        "chondrocyte",
+        "elastic_chondrocyte",
+        "fibrochondrocyte",
+        "hyaline_chondrocyte",
+        "hypertrophic_chondrocyte",
+        "proliferating_chondrocyte",
+        "resting_chondrocyte",
+        "sesamoid_chondrocyte"
+      ],
+      "merged_source_labels": [
+        "Articular chondrocyte",
+        "Chondrocyte",
+        "Fibrochondrocyte",
+        "Hypertrophic chondrocyte",
+        "Proliferating chondrocyte",
+        "Resting chondrocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_choroid_plexus_epithelial_cell": {
+      "label": "Choroid plexus epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "choroid_plexus_epithelial_cell"
+      ],
+      "merged_source_labels": [
+        "Choroid plexus epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_ectoderm__neural_crest": {
+      "label": "Neural crest",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage": {
+      "label": "Peripheral neural and pigment lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells": {
+      "label": "Neural crest-derived cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_chromaffin_cell": {
+      "label": "Chromaffin cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "chromaffin_cell"
+      ],
+      "merged_source_labels": [
+        "Chromaffin cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_ciliated_airway_epithelial_cell": {
+      "label": "Ciliated airway epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "ciliated_bronchiolar_cell"
+      ],
+      "merged_source_labels": [
+        "Ciliated bronchiolar epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_endoderm__m_llerian_urogenital_epithelial_lineage": {
+      "label": "M\u00fcllerian / urogenital epithelial lineage",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage": {
+      "label": "Reproductive epithelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells": {
+      "label": "Reproductive epithelial cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_ciliated_epithelial_cell": {
+      "label": "Ciliated epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "ciliated_columnar_epithelial_cell",
+        "ciliated_tubal_cell"
+      ],
+      "merged_source_labels": [
+        "Ciliated columnar epithelial cell",
+        "Ciliated tubal epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_club_cell": {
+      "label": "Club cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "club_cell",
+        "club_cell_bronchiole"
+      ],
+      "merged_source_labels": [
+        "Club cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_dendritic_cell": {
+      "label": "Dendritic cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_dendritic_cell",
+        "appendix_dendritic_cell",
+        "colon_dendritic_cell",
+        "dendritic_cell_ln",
+        "dendritic_cell_spleen",
+        "dermal_dendritic_cell",
+        "esophagus_dendritic_cell",
+        "gallbladder_dendritic_cell",
+        "lung_dendritic_cell",
+        "malt_dendritic_cell",
+        "mesentery_dendritic_cell",
+        "oral_cavity_dendritic_cell",
+        "rectum_dendritic_cell",
+        "small_intestine_dendritic_cell",
+        "stomach_dendritic_cell",
+        "thymic_dendritic_cell",
+        "tonsillar_dendritic_cell"
+      ],
+      "merged_source_labels": [
+        "Dendritic cell",
+        "Dermal dendritic cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_dentate_granule_cell": {
+      "label": "Dentate granule cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "dentate_granule_cell"
+      ],
+      "merged_source_labels": [
+        "Dentate granule cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_mesoderm__intermediate_mesoderm": {
+      "label": "Intermediate mesoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage": {
+      "label": "Renal epithelial and stromal lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells": {
+      "label": "Kidney cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_distal_tubule_epithelial_cell": {
+      "label": "Distal tubule epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "distal_convoluted_tubule_cell"
+      ],
+      "merged_source_labels": [
+        "Distal convoluted tubule cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_dorsal_horn_interneuron": {
+      "label": "Dorsal horn interneuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "dorsal_horn_interneuron"
+      ],
+      "merged_source_labels": [
+        "Dorsal horn interneuron"
+      ],
+      "deduplicated": true
+    },
+    "cell_eccrine_gland_cell": {
+      "label": "Eccrine gland cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "clear_cell_eccrine",
+        "dark_cell_eccrine"
+      ],
+      "merged_source_labels": [
+        "Eccrine clear cell",
+        "Eccrine dark cell"
+      ],
+      "deduplicated": true
+    },
+    "tissue_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage": {
+      "label": "Vascular and lymphatic lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage__vascular_wall_cells": {
+      "label": "Vascular wall cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_endothelial_cell": {
+      "label": "Endothelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "adrenal_vessels_endothelial_cell",
+        "anus_submucosal_endothelial_cell",
+        "anus_vessel_endothelial_cell",
+        "appendix_submucosal_endothelial_cell",
+        "appendix_vessel_endothelial_cell",
+        "bladder_vessel_endothelial_cell",
+        "brain_vessel_endothelial_cell",
+        "bronchial_vessel_endothelial_cell",
+        "cardiac_endothelial_cell",
+        "cardiac_vein_endothelial_cell",
+        "cerebral_artery_endothelial_cell",
+        "choroid_endothelial_cell",
+        "colon_submucosal_endothelial_cell",
+        "colon_vessel_endothelial_cell",
+        "coronary_artery_endothelial_cell",
+        "cutaneous_vessel_endothelial_cell",
+        "dermal_endothelial_cell",
+        "dural_venous_sinus_endothelial_cell",
+        "endocardial_endothelial_cell",
+        "esophagus_submucosal_endothelial_cell",
+        "esophagus_vessel_endothelial_cell",
+        "fetal_endothelial_cell",
+        "gallbladder_submucosal_endothelial_cell",
+        "gallbladder_vessel_endothelial_cell",
+        "glomerular_endothelial_cell",
+        "heart_coronary_endothelial_cell",
+        "hepatic_artery_endothelial_cell",
+        "larynx_vessel_endothelial_cell",
+        "mesentery_submucosal_endothelial_cell",
+        "mesentery_vessel_endothelial_cell",
+        "oral_cavity_submucosal_endothelial_cell",
+        "oral_cavity_vessel_endothelial_cell",
+        "ovarian_endothelial_cell",
+        "ovarian_vessels_endothelial_cell",
+        "pancreatic_vessel_endothelial_cell",
+        "pleura_vessel_endothelial_cell",
+        "portal_endothelial_cell",
+        "portal_vein_endothelial_cell",
+        "pulmonary_capillary_endothelial_cell",
+        "pulmonary_vessel_endothelial_cell",
+        "rectum_submucosal_endothelial_cell",
+        "rectum_vessel_endothelial_cell",
+        "renal_arterial_endothelial_cell",
+        "renal_artery_endothelial_cell",
+        "renal_vein_endothelial_cell",
+        "renal_venous_endothelial_cell",
+        "small_intestine_submucosal_endothelial_cell",
+        "small_intestine_vessel_endothelial_cell",
+        "spiral_artery_endothelial_cell",
+        "stomach_submucosal_endothelial_cell",
+        "stomach_vessel_endothelial_cell",
+        "testicular_vessels_endothelial_cell",
+        "thyroid_arteries_endothelial_cell",
+        "thyroid_vessel_endothelial_cell",
+        "trachea_vessel_endothelial_cell",
+        "ureter_vessel_endothelial_cell",
+        "urethra_vessel_endothelial_cell",
+        "uterine_arteries_endothelial_cell",
+        "valvular_endothelial_cell",
+        "vasa_recta_endothelial_cell"
+      ],
+      "merged_source_labels": [
+        "Arterial endothelial cell",
+        "Cardiac endothelial cell",
+        "Choroid endothelial cell",
+        "Dermal endothelial cell",
+        "Endocardial endothelial cell",
+        "Endothelial cell",
+        "Fetal endothelial cell",
+        "Glomerular endothelial cell",
+        "Ovarian endothelial cell",
+        "Portal endothelial cell",
+        "Pulmonary capillary endothelial cell",
+        "Spiral artery endothelial cell",
+        "Submucosal endothelial cell",
+        "Valvular endothelial cell",
+        "Vasa recta endothelial cell",
+        "Venous endothelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_enteric_glial_cell": {
+      "label": "Enteric glial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "enteric_glial_cell"
+      ],
+      "merged_source_labels": [
+        "Enteric glial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_enteric_neuron": {
+      "label": "Enteric neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "enteric_neuron"
+      ],
+      "merged_source_labels": [
+        "Enteric neuron"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_endoderm__foregut_midgut_hindgut_endoderm": {
+      "label": "Foregut / midgut / hindgut endoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage": {
+      "label": "Gastrointestinal epithelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells": {
+      "label": "Gastrointestinal epithelial cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_enterocyte": {
+      "label": "Enterocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "small_intestine_enterocyte"
+      ],
+      "merged_source_labels": [
+        "Enterocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_enteroendocrine_cell": {
+      "label": "Enteroendocrine cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "appendix_enteroendocrine_cell",
+        "colon_enteroendocrine_cell",
+        "small_intestine_enteroendocrine_cell",
+        "stomach_enteroendocrine_cell"
+      ],
+      "merged_source_labels": [
+        "Enteroendocrine cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_eosinophil": {
+      "label": "Eosinophil",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "eosinophil"
+      ],
+      "merged_source_labels": [
+        "Eosinophil"
+      ],
+      "deduplicated": true
+    },
+    "cell_epicardial_mesothelial_cell": {
+      "label": "Epicardial mesothelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "epicardial_mesothelial_cell"
+      ],
+      "merged_source_labels": [
+        "Epicardial mesothelial cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_endoderm__general_epithelial_lineage": {
+      "label": "General epithelial lineage",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_endoderm__general_epithelial_lineage__context_dependent_epithelial_lineage": {
+      "label": "Context-dependent epithelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__general_epithelial_lineage__context_dependent_epithelial_lineage__generic_epithelial_cells": {
+      "label": "Generic epithelial cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_epithelial_cell": {
+      "label": "Epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_epithelial_cell",
+        "appendix_epithelial_cell",
+        "colon_epithelial_cell",
+        "esophagus_epithelial_cell",
+        "gallbladder_epithelial_cell",
+        "larynx_epithelial_cell",
+        "mesentery_epithelial_cell",
+        "oral_cavity_epithelial_cell",
+        "rectum_epithelial_cell",
+        "small_intestine_epithelial_cell",
+        "stomach_epithelial_cell",
+        "trachea_epithelial_cell"
+      ],
+      "merged_source_labels": [
+        "Epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_erythrocyte": {
+      "label": "Erythrocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "erythrocyte"
+      ],
+      "merged_source_labels": [
+        "Erythrocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_erythroid_precursor": {
+      "label": "Erythroid precursor",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "erythroid_precursor"
+      ],
+      "merged_source_labels": [
+        "Erythroid precursor"
+      ],
+      "deduplicated": true
+    },
+    "cell_excitatory_pyramidal_neuron": {
+      "label": "Excitatory pyramidal neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "excitatory_pyramidal_neuron"
+      ],
+      "merged_source_labels": [
+        "Excitatory pyramidal neuron"
+      ],
+      "deduplicated": true
+    },
+    "cell_extraglomerular_mesangial_cell": {
+      "label": "Extraglomerular mesangial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "extraglomerular_mesangial_cell"
+      ],
+      "merged_source_labels": [
+        "Extraglomerular mesangial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_fibroblast": {
+      "label": "Fibroblast",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "adrenal_vessels_fibroblast",
+        "anus_fibroblast",
+        "anus_nerve_endoneurial_fibroblast",
+        "anus_submucosal_fibroblast",
+        "anus_vessel_fibroblast",
+        "appendix_fibroblast",
+        "appendix_nerve_endoneurial_fibroblast",
+        "appendix_submucosal_fibroblast",
+        "appendix_vessel_fibroblast",
+        "bladder_nerve_endoneurial_fibroblast",
+        "bladder_vessel_fibroblast",
+        "brain_vessel_fibroblast",
+        "bronchial_vessel_fibroblast",
+        "cardiac_autonomic_endoneurial_fibroblast",
+        "cardiac_vein_fibroblast",
+        "cerebral_artery_fibroblast",
+        "choroid_fibroblast",
+        "colon_fibroblast",
+        "colon_nerve_endoneurial_fibroblast",
+        "colon_submucosal_fibroblast",
+        "colon_vessel_fibroblast",
+        "coronary_artery_fibroblast",
+        "cutaneous_nerve_endoneurial_fibroblast",
+        "cutaneous_vessel_fibroblast",
+        "dermal_fibroblast",
+        "dural_fibroblast",
+        "dural_venous_sinus_fibroblast",
+        "endocrine_autonomic_nerves_endoneurial_fibroblast",
+        "epicardial_fibroblast",
+        "esophagus_fibroblast",
+        "esophagus_nerve_endoneurial_fibroblast",
+        "esophagus_submucosal_fibroblast",
+        "esophagus_vessel_fibroblast",
+        "gallbladder_fibroblast",
+        "gallbladder_nerve_endoneurial_fibroblast",
+        "gallbladder_submucosal_fibroblast",
+        "gallbladder_vessel_fibroblast",
+        "heart_cardiac_endoneurial_fibroblast",
+        "heart_coronary_fibroblast",
+        "hepatic_artery_fibroblast",
+        "hepatic_nerve_endoneurial_fibroblast",
+        "larynx_nerve_endoneurial_fibroblast",
+        "larynx_vessel_fibroblast",
+        "ligament_fibroblast",
+        "liver_capsular_fibroblast",
+        "mesentery_fibroblast",
+        "mesentery_nerve_endoneurial_fibroblast",
+        "mesentery_submucosal_fibroblast",
+        "mesentery_vessel_fibroblast",
+        "oral_cavity_fibroblast",
+        "oral_cavity_nerve_endoneurial_fibroblast",
+        "oral_cavity_submucosal_fibroblast",
+        "oral_cavity_vessel_fibroblast",
+        "ovarian_vessels_fibroblast",
+        "pancreatic_nerve_endoneurial_fibroblast",
+        "pancreatic_vessel_fibroblast",
+        "pelvic_autonomic_nerves_endoneurial_fibroblast",
+        "pial_fibroblast",
+        "pleura_nerve_endoneurial_fibroblast",
+        "pleura_vessel_fibroblast",
+        "portal_vein_fibroblast",
+        "prostatic_fibroblast",
+        "pulmonary_fibroblast",
+        "pulmonary_nerve_endoneurial_fibroblast",
+        "pulmonary_vessel_fibroblast",
+        "rectum_fibroblast",
+        "rectum_nerve_endoneurial_fibroblast",
+        "rectum_submucosal_fibroblast",
+        "rectum_vessel_fibroblast",
+        "renal_artery_fibroblast",
+        "renal_autonomic_endoneurial_fibroblast",
+        "renal_capsular_fibroblast",
+        "renal_nerve_endoneurial_fibroblast",
+        "renal_vein_fibroblast",
+        "small_intestine_fibroblast",
+        "small_intestine_nerve_endoneurial_fibroblast",
+        "small_intestine_submucosal_fibroblast",
+        "small_intestine_vessel_fibroblast",
+        "stomach_fibroblast",
+        "stomach_nerve_endoneurial_fibroblast",
+        "stomach_submucosal_fibroblast",
+        "stomach_vessel_fibroblast",
+        "subendocardial_fibroblast",
+        "testicular_vessels_fibroblast",
+        "thyroid_arteries_fibroblast",
+        "thyroid_vessel_fibroblast",
+        "trachea_nerve_endoneurial_fibroblast",
+        "trachea_vessel_fibroblast",
+        "ureter_nerve_endoneurial_fibroblast",
+        "ureter_vessel_fibroblast",
+        "urethra_nerve_endoneurial_fibroblast",
+        "urethra_vessel_fibroblast",
+        "uterine_arteries_fibroblast",
+        "valvular_interstitial_cell"
+      ],
+      "merged_source_labels": [
+        "Adventitial fibroblast",
+        "Capsular fibroblast",
+        "Choroid fibroblast",
+        "Dermal fibroblast",
+        "Dural fibroblast",
+        "Endoneurial fibroblast",
+        "Epicardial fibroblast",
+        "Fibroblast",
+        "Ligament fibroblast",
+        "Pial fibroblast",
+        "Pulmonary fibroblast",
+        "Subendocardial fibroblast",
+        "Submucosal fibroblast",
+        "Valvular interstitial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_follicular_dendritic_cell": {
+      "label": "Follicular dendritic cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "follicular_dendritic_cell",
+        "follicular_dendritic_cell_spleen"
+      ],
+      "merged_source_labels": [
+        "Follicular dendritic cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_gamma_motor_neuron": {
+      "label": "Gamma motor neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "gamma_motor_neuron"
+      ],
+      "merged_source_labels": [
+        "Gamma motor neuron"
+      ],
+      "deduplicated": true
+    },
+    "cell_gastric_chief_cell": {
+      "label": "Gastric chief cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "stomach_chief_cell"
+      ],
+      "merged_source_labels": [
+        "Chief cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_gastric_parietal_cell": {
+      "label": "Gastric parietal cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "stomach_parietal_cell"
+      ],
+      "merged_source_labels": [
+        "Parietal cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_glandular_epithelial_cell": {
+      "label": "Glandular epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "endocervical_glandular_cell",
+        "endometrial_glandular_epithelial_cell"
+      ],
+      "merged_source_labels": [
+        "Endocervical glandular cell",
+        "Endometrial glandular epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_goblet_cell": {
+      "label": "Goblet cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "appendix_goblet_cell",
+        "colon_goblet_cell",
+        "goblet_cell",
+        "larynx_goblet_cell",
+        "small_intestine_goblet_cell",
+        "trachea_goblet_cell"
+      ],
+      "merged_source_labels": [
+        "Goblet cell"
+      ],
+      "deduplicated": true
+    },
+    "tissue_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage": {
+      "label": "Gonadal somatic lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage__gonadal_support_steroidogenic_cells": {
+      "label": "Gonadal support/steroidogenic cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_granulosa_cell": {
+      "label": "Granulosa cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "granulosa_cell"
+      ],
+      "merged_source_labels": [
+        "Granulosa cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_hematopoietic_stem_cell": {
+      "label": "Hematopoietic stem cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "hematopoietic_stem_cell"
+      ],
+      "merged_source_labels": [
+        "Hematopoietic stem cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_hepatic_stellate_cell": {
+      "label": "Hepatic stellate cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "hepatic_stellate_cell"
+      ],
+      "merged_source_labels": [
+        "Hepatic stellate cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_hepatocyte": {
+      "label": "Hepatocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "hepatocyte"
+      ],
+      "merged_source_labels": [
+        "Hepatocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_hypothalamic_neuron": {
+      "label": "Hypothalamic neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "hypothalamic_axon_terminal"
+      ],
+      "merged_source_labels": [
+        "Hypothalamic axon terminal"
+      ],
+      "deduplicated": true
+    },
+    "cell_inhibitory_interneuron": {
+      "label": "Inhibitory interneuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "inhibitory_interneuron"
+      ],
+      "merged_source_labels": [
+        "Inhibitory interneuron"
+      ],
+      "deduplicated": true
+    },
+    "cell_intercalated_cell": {
+      "label": "Intercalated cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "alpha_intercalated_cell",
+        "beta_intercalated_cell",
+        "medullary_intercalated_cell"
+      ],
+      "merged_source_labels": [
+        "Alpha intercalated cell",
+        "Beta intercalated cell",
+        "Medullary intercalated cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_interstitial_cell_of_cajal": {
+      "label": "Interstitial cell of Cajal",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_interstitial_cell_of_cajal",
+        "appendix_interstitial_cell_of_cajal",
+        "colon_interstitial_cell_of_cajal",
+        "esophagus_interstitial_cell_of_cajal",
+        "gallbladder_interstitial_cell_of_cajal",
+        "mesentery_interstitial_cell_of_cajal",
+        "oral_cavity_interstitial_cell_of_cajal",
+        "rectum_interstitial_cell_of_cajal",
+        "small_intestine_interstitial_cell_of_cajal",
+        "stomach_interstitial_cell_of_cajal"
+      ],
+      "merged_source_labels": [
+        "Interstitial cell of Cajal"
+      ],
+      "deduplicated": true
+    },
+    "cell_juxtaglomerular_cell": {
+      "label": "Juxtaglomerular cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "juxtaglomerular_cell"
+      ],
+      "merged_source_labels": [
+        "Juxtaglomerular cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_keratinocyte": {
+      "label": "Keratinocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "basal_keratinocyte",
+        "hair_matrix_keratinocyte",
+        "nail_bed_keratinocyte",
+        "onychocyte",
+        "outer_root_sheath_cell",
+        "suprabasal_keratinocyte"
+      ],
+      "merged_source_labels": [
+        "Basal keratinocyte",
+        "Hair matrix keratinocyte",
+        "Nail bed keratinocyte",
+        "Onychocyte",
+        "Outer root sheath cell",
+        "Suprabasal keratinocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_kupffer_cell": {
+      "label": "Kupffer cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "kupffer_cell"
+      ],
+      "merged_source_labels": [
+        "Kupffer cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_langerhans_cell": {
+      "label": "Langerhans cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "langerhans_cell"
+      ],
+      "merged_source_labels": [
+        "Langerhans cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_leydig_cell": {
+      "label": "Leydig cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "leydig_cell"
+      ],
+      "merged_source_labels": [
+        "Leydig cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_luminal_epithelial_cell": {
+      "label": "Luminal epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "luminal_secretory_cell_prostate"
+      ],
+      "merged_source_labels": [
+        "Luminal secretory cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_lymphatic_endothelial_cell": {
+      "label": "Lymphatic endothelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "lung_lymphatic_endothelial_cell"
+      ],
+      "merged_source_labels": [
+        "Lymphatic endothelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_m_cell": {
+      "label": "M cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "small_intestine_m_cell",
+        "tonsillar_m_cell"
+      ],
+      "merged_source_labels": [
+        "M cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_macrophage": {
+      "label": "Macrophage",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_macrophage",
+        "appendix_macrophage",
+        "colon_macrophage",
+        "esophagus_macrophage",
+        "gallbladder_macrophage",
+        "hofbauer_cell",
+        "macrophage_ln",
+        "marrow_macrophage",
+        "mesentery_macrophage",
+        "oral_cavity_macrophage",
+        "rectum_macrophage",
+        "resident_cardiac_macrophage",
+        "small_intestine_macrophage",
+        "splenic_macrophage",
+        "stomach_macrophage",
+        "subcutaneous_macrophage",
+        "testicular_macrophage"
+      ],
+      "merged_source_labels": [
+        "Hofbauer cell",
+        "Macrophage",
+        "Marrow macrophage",
+        "Resident cardiac macrophage",
+        "Splenic macrophage",
+        "Testicular macrophage"
+      ],
+      "deduplicated": true
+    },
+    "cell_macula_densa_cell": {
+      "label": "Macula densa cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "macula_densa_cell"
+      ],
+      "merged_source_labels": [
+        "Macula densa cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_mast_cell": {
+      "label": "Mast cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "mast_cell"
+      ],
+      "merged_source_labels": [
+        "Mast cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_medium_spiny_neuron": {
+      "label": "Medium spiny neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "medium_spiny_neuron"
+      ],
+      "merged_source_labels": [
+        "Medium spiny neuron"
+      ],
+      "deduplicated": true
+    },
+    "cell_megakaryocyte": {
+      "label": "Megakaryocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "megakaryocyte"
+      ],
+      "merged_source_labels": [
+        "Megakaryocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_melanocyte": {
+      "label": "Melanocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "follicular_melanocyte",
+        "melanocyte"
+      ],
+      "merged_source_labels": [
+        "Follicular melanocyte",
+        "Melanocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_merkel_cell": {
+      "label": "Merkel cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "merkel_cell"
+      ],
+      "merged_source_labels": [
+        "Merkel cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_mesangial_cell": {
+      "label": "Mesangial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "mesangial_cell"
+      ],
+      "merged_source_labels": [
+        "Mesangial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_mesothelial_cell": {
+      "label": "Mesothelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "pleura_mesothelial_cell"
+      ],
+      "merged_source_labels": [
+        "Mesothelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_microglial_cell": {
+      "label": "Microglial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "microglial_cell"
+      ],
+      "merged_source_labels": [
+        "Microglial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_monocyte": {
+      "label": "Monocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "monocyte"
+      ],
+      "merged_source_labels": [
+        "Monocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_motor_neuron": {
+      "label": "Motor neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "motor_neuron_terminal"
+      ],
+      "merged_source_labels": [
+        "Motor neuron terminal"
+      ],
+      "deduplicated": true
+    },
+    "cell_mucous_cell": {
+      "label": "Mucous cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "stomach_mucous_neck_cell"
+      ],
+      "merged_source_labels": [
+        "Mucous neck cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_myeloid_precursor": {
+      "label": "Myeloid precursor",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "myeloid_precursor"
+      ],
+      "merged_source_labels": [
+        "Myeloid precursor"
+      ],
+      "deduplicated": true
+    },
+    "cell_myoepithelial_cell": {
+      "label": "Myoepithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "apocrine_myoepithelial_cell",
+        "myoepithelial_cell_eccrine"
+      ],
+      "merged_source_labels": [
+        "Myoepithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_nk_cell": {
+      "label": "NK cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "nk_cell"
+      ],
+      "merged_source_labels": [
+        "NK cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_neuron": {
+      "label": "Neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_nerve_axon",
+        "appendix_nerve_axon",
+        "axon_cns",
+        "bladder_nerve_axon",
+        "cardiac_autonomic_axon",
+        "cns_axon_spinal",
+        "colon_nerve_axon",
+        "cutaneous_nerve_axon",
+        "endocrine_autonomic_nerves_axon",
+        "esophagus_nerve_axon",
+        "gallbladder_nerve_axon",
+        "heart_cardiac_axon",
+        "hepatic_nerve_axon",
+        "larynx_nerve_axon",
+        "mesentery_nerve_axon",
+        "oral_cavity_nerve_axon",
+        "pancreatic_nerve_axon",
+        "pelvic_autonomic_nerves_axon",
+        "pleura_nerve_axon",
+        "pulmonary_nerve_axon",
+        "rectum_nerve_axon",
+        "renal_autonomic_axon",
+        "renal_nerve_axon",
+        "small_intestine_nerve_axon",
+        "stomach_nerve_axon",
+        "trachea_nerve_axon",
+        "ureter_nerve_axon",
+        "urethra_nerve_axon"
+      ],
+      "merged_source_labels": [
+        "CNS axon",
+        "Neuron axon"
+      ],
+      "deduplicated": true
+    },
+    "cell_neutrophil": {
+      "label": "Neutrophil",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "neutrophil"
+      ],
+      "merged_source_labels": [
+        "Neutrophil"
+      ],
+      "deduplicated": true
+    },
+    "cell_oligodendrocyte": {
+      "label": "Oligodendrocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "oligodendrocyte",
+        "oligodendrocyte_white_matter",
+        "spinal_oligodendrocyte"
+      ],
+      "merged_source_labels": [
+        "Oligodendrocyte"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_mesoderm__primordial_germ_cell_associated_lineage": {
+      "label": "Primordial germ cell-associated lineage",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__primordial_germ_cell_associated_lineage__germ_cell_lineage": {
+      "label": "Germ cell lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__primordial_germ_cell_associated_lineage__germ_cell_lineage__germ_cells": {
+      "label": "Germ cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_oocyte": {
+      "label": "Oocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "oocyte"
+      ],
+      "merged_source_labels": [
+        "Oocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_osteoblast": {
+      "label": "Osteoblast",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "flat_bone_osteoblast",
+        "irregular_bone_osteoblast",
+        "osteoblast",
+        "short_bone_osteoblast"
+      ],
+      "merged_source_labels": [
+        "Osteoblast"
+      ],
+      "deduplicated": true
+    },
+    "cell_osteoclast": {
+      "label": "Osteoclast",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "flat_bone_osteoclast",
+        "irregular_bone_osteoclast",
+        "osteoclast"
+      ],
+      "merged_source_labels": [
+        "Osteoclast"
+      ],
+      "deduplicated": true
+    },
+    "cell_osteocyte": {
+      "label": "Osteocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "diploe_osteocyte",
+        "flat_bone_osteocyte",
+        "irregular_bone_osteocyte",
+        "osteocyte",
+        "sesamoid_osteocyte",
+        "short_bone_osteocyte",
+        "trabecular_osteocyte"
+      ],
+      "merged_source_labels": [
+        "Osteocyte"
+      ],
+      "deduplicated": true
+    },
+    "tissue_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage": {
+      "label": "Pancreatic epithelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage__pancreatic_epithelial_endocrine_cells": {
+      "label": "Pancreatic epithelial/endocrine cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_pancreatic_acinar_cell": {
+      "label": "Pancreatic acinar cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "pancreatic_acinar_cell"
+      ],
+      "merged_source_labels": [
+        "Pancreatic acinar cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_pancreatic_duct_epithelial_cell": {
+      "label": "Pancreatic duct epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "pancreatic_duct_cell"
+      ],
+      "merged_source_labels": [
+        "Pancreatic duct epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_pancreatic_endocrine_cell": {
+      "label": "Pancreatic endocrine cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "alpha_cell",
+        "beta_cell",
+        "delta_cell",
+        "pancreatic_polypeptide_cell"
+      ],
+      "merged_source_labels": [
+        "Alpha cell",
+        "Beta cell",
+        "Delta cell",
+        "PP cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_paneth_cell": {
+      "label": "Paneth cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "appendix_paneth_cell",
+        "colon_paneth_cell",
+        "small_intestine_paneth_cell"
+      ],
+      "merged_source_labels": [
+        "Paneth cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_parafollicular_c_cell": {
+      "label": "Parafollicular C cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "parafollicular_c_cell"
+      ],
+      "merged_source_labels": [
+        "Parafollicular C cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_endoderm__pharyngeal_pouch_endoderm": {
+      "label": "Pharyngeal pouch endoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage": {
+      "label": "Thyroid, parathyroid, and thymic epithelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage__pharyngeal_pouch_epithelial_cells": {
+      "label": "Pharyngeal pouch epithelial cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_parathyroid_chief_cell": {
+      "label": "Parathyroid chief cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "chief_cell_parathyroid"
+      ],
+      "merged_source_labels": [
+        "Parathyroid chief cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_parathyroid_oxyphil_cell": {
+      "label": "Parathyroid oxyphil cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "oxyphil_cell"
+      ],
+      "merged_source_labels": [
+        "Oxyphil cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_parietal_epithelial_cell": {
+      "label": "Parietal epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "parietal_epithelial_cell"
+      ],
+      "merged_source_labels": [
+        "Parietal epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_pericyte": {
+      "label": "Pericyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "adrenal_vessels_pericyte",
+        "anus_vessel_pericyte",
+        "appendix_vessel_pericyte",
+        "bladder_vessel_pericyte",
+        "brain_vessel_pericyte",
+        "bronchial_vessel_pericyte",
+        "cardiac_pericyte",
+        "cardiac_vein_pericyte",
+        "cerebral_artery_pericyte",
+        "colon_vessel_pericyte",
+        "coronary_artery_pericyte",
+        "cutaneous_vessel_pericyte",
+        "dural_venous_sinus_pericyte",
+        "esophagus_vessel_pericyte",
+        "gallbladder_vessel_pericyte",
+        "heart_coronary_pericyte",
+        "hepatic_artery_pericyte",
+        "larynx_vessel_pericyte",
+        "mesentery_vessel_pericyte",
+        "oral_cavity_vessel_pericyte",
+        "ovarian_vessels_pericyte",
+        "pancreatic_vessel_pericyte",
+        "pleura_vessel_pericyte",
+        "portal_vein_pericyte",
+        "pulmonary_vessel_pericyte",
+        "rectum_vessel_pericyte",
+        "renal_artery_pericyte",
+        "renal_vein_pericyte",
+        "small_intestine_vessel_pericyte",
+        "stomach_vessel_pericyte",
+        "testicular_vessels_pericyte",
+        "thyroid_arteries_pericyte",
+        "thyroid_vessel_pericyte",
+        "trachea_vessel_pericyte",
+        "ureter_vessel_pericyte",
+        "urethra_vessel_pericyte",
+        "uterine_arteries_pericyte",
+        "vasa_recta_pericyte"
+      ],
+      "merged_source_labels": [
+        "Cardiac pericyte",
+        "Pericyte",
+        "Vasa recta pericyte"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_mesoderm__context_dependent_mesenchymal_lineage": {
+      "label": "Context-dependent mesenchymal lineage",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_mesoderm__context_dependent_mesenchymal_lineage__other_adult_cell_lineage": {
+      "label": "Other adult cell lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__context_dependent_mesenchymal_lineage__other_adult_cell_lineage__other_adult_cells": {
+      "label": "Other adult cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_perineurial_cell": {
+      "label": "Perineurial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_nerve_perineurial_cell",
+        "appendix_nerve_perineurial_cell",
+        "bladder_nerve_perineurial_cell",
+        "cardiac_autonomic_perineurial_cell",
+        "colon_nerve_perineurial_cell",
+        "cutaneous_nerve_perineurial_cell",
+        "endocrine_autonomic_nerves_perineurial_cell",
+        "esophagus_nerve_perineurial_cell",
+        "gallbladder_nerve_perineurial_cell",
+        "heart_cardiac_perineurial_cell",
+        "hepatic_nerve_perineurial_cell",
+        "larynx_nerve_perineurial_cell",
+        "mesentery_nerve_perineurial_cell",
+        "oral_cavity_nerve_perineurial_cell",
+        "pancreatic_nerve_perineurial_cell",
+        "pelvic_autonomic_nerves_perineurial_cell",
+        "pleura_nerve_perineurial_cell",
+        "pulmonary_nerve_perineurial_cell",
+        "rectum_nerve_perineurial_cell",
+        "renal_autonomic_perineurial_cell",
+        "renal_nerve_perineurial_cell",
+        "small_intestine_nerve_perineurial_cell",
+        "stomach_nerve_perineurial_cell",
+        "trachea_nerve_perineurial_cell",
+        "ureter_nerve_perineurial_cell",
+        "urethra_nerve_perineurial_cell"
+      ],
+      "merged_source_labels": [
+        "Perineurial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_pituicyte": {
+      "label": "Pituicyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "pituicyte"
+      ],
+      "merged_source_labels": [
+        "Pituicyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_plasma_cell": {
+      "label": "Plasma cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_plasma_cell",
+        "appendix_plasma_cell",
+        "colon_plasma_cell",
+        "esophagus_plasma_cell",
+        "gallbladder_plasma_cell",
+        "malt_plasma_cell",
+        "mesentery_plasma_cell",
+        "oral_cavity_plasma_cell",
+        "plasma_cell_bone_marrow",
+        "plasma_cell_ln",
+        "plasma_cell_spleen",
+        "rectum_plasma_cell",
+        "small_intestine_plasma_cell",
+        "stomach_plasma_cell"
+      ],
+      "merged_source_labels": [
+        "Plasma cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_platelet": {
+      "label": "Platelet",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "platelet"
+      ],
+      "merged_source_labels": [
+        "Platelet"
+      ],
+      "deduplicated": true
+    },
+    "cell_podocyte": {
+      "label": "Podocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "podocyte"
+      ],
+      "merged_source_labels": [
+        "Podocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_preganglionic_autonomic_neuron": {
+      "label": "Preganglionic autonomic neuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "preganglionic_autonomic_neuron"
+      ],
+      "merged_source_labels": [
+        "Preganglionic autonomic neuron"
+      ],
+      "deduplicated": true
+    },
+    "cell_principal_cell": {
+      "label": "Principal cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "medullary_principal_cell",
+        "principal_cell",
+        "principal_cell_epididymis"
+      ],
+      "merged_source_labels": [
+        "Medullary principal cell",
+        "Principal cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_proximal_tubule_epithelial_cell": {
+      "label": "Proximal tubule epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "proximal_tubule_epithelial_cell"
+      ],
+      "merged_source_labels": [
+        "Proximal tubule epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_purkinje_cell": {
+      "label": "Purkinje cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "purkinje_cell"
+      ],
+      "merged_source_labels": [
+        "Purkinje cell"
+      ],
+      "deduplicated": true
+    },
+    "tissue_lineage_mesoderm__paraxial_mesoderm__skeletal_muscle_lineage": {
+      "label": "Skeletal muscle lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_muscle_lineage__skeletal_muscle_cells": {
+      "label": "Skeletal muscle cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_satellite_cell": {
+      "label": "Satellite cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "satellite_cell"
+      ],
+      "merged_source_labels": [
+        "Satellite cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_schwann_cell": {
+      "label": "Schwann cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "anus_nerve_schwann_cell",
+        "appendix_nerve_schwann_cell",
+        "bladder_nerve_schwann_cell",
+        "cardiac_autonomic_schwann_cell",
+        "colon_nerve_schwann_cell",
+        "cutaneous_nerve_schwann_cell",
+        "endocrine_autonomic_nerves_schwann_cell",
+        "esophagus_nerve_schwann_cell",
+        "gallbladder_nerve_schwann_cell",
+        "heart_cardiac_schwann_cell",
+        "hepatic_nerve_schwann_cell",
+        "larynx_nerve_schwann_cell",
+        "mesentery_nerve_schwann_cell",
+        "oral_cavity_nerve_schwann_cell",
+        "pancreatic_nerve_schwann_cell",
+        "pelvic_autonomic_nerves_schwann_cell",
+        "pleura_nerve_schwann_cell",
+        "pulmonary_nerve_schwann_cell",
+        "rectum_nerve_schwann_cell",
+        "renal_autonomic_schwann_cell",
+        "renal_nerve_schwann_cell",
+        "small_intestine_nerve_schwann_cell",
+        "stomach_nerve_schwann_cell",
+        "terminal_schwann_cell",
+        "trachea_nerve_schwann_cell",
+        "ureter_nerve_schwann_cell",
+        "urethra_nerve_schwann_cell"
+      ],
+      "merged_source_labels": [
+        "Schwann cell",
+        "Terminal Schwann cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_sebocyte": {
+      "label": "Sebocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "sebaceous_basal_cell",
+        "sebocyte"
+      ],
+      "merged_source_labels": [
+        "Sebaceous basal cell",
+        "Sebocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_secretory_epithelial_cell": {
+      "label": "Secretory epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "secretory_tubal_cell"
+      ],
+      "merged_source_labels": [
+        "Secretory tubal epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_sertoli_cell": {
+      "label": "Sertoli cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "sertoli_cell"
+      ],
+      "merged_source_labels": [
+        "Sertoli cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_sinusoidal_endothelial_cell": {
+      "label": "Sinusoidal endothelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "bone_marrow_sinusoidal_endothelial_cell",
+        "liver_sinusoidal_endothelial_cell",
+        "splenic_sinusoidal_endothelial_cell"
+      ],
+      "merged_source_labels": [
+        "Liver sinusoidal endothelial cell",
+        "Sinusoidal endothelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_skeletal_myofiber": {
+      "label": "Skeletal myofiber",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "postsynaptic_myofiber_region",
+        "type_i_myofiber",
+        "type_ii_myofiber"
+      ],
+      "merged_source_labels": [
+        "Postsynaptic myofiber region",
+        "Type I skeletal myofiber",
+        "Type II skeletal myofiber"
+      ],
+      "deduplicated": true
+    },
+    "cell_smooth_muscle_cell": {
+      "label": "Smooth muscle cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "adrenal_vessels_vascular_smooth_muscle_cell",
+        "airway_smooth_muscle_cell",
+        "anus_smooth_muscle_cell",
+        "anus_vessel_vascular_smooth_muscle_cell",
+        "appendix_smooth_muscle_cell",
+        "appendix_vessel_vascular_smooth_muscle_cell",
+        "bladder_smooth_muscle_cell",
+        "bladder_vessel_vascular_smooth_muscle_cell",
+        "brain_vessel_vascular_smooth_muscle_cell",
+        "bronchial_vessel_vascular_smooth_muscle_cell",
+        "cardiac_vein_vascular_smooth_muscle_cell",
+        "cerebral_artery_vascular_smooth_muscle_cell",
+        "colon_smooth_muscle_cell",
+        "colon_vessel_vascular_smooth_muscle_cell",
+        "coronary_artery_vascular_smooth_muscle_cell",
+        "cutaneous_vessel_vascular_smooth_muscle_cell",
+        "dural_venous_sinus_vascular_smooth_muscle_cell",
+        "esophagus_smooth_muscle_cell",
+        "esophagus_vessel_vascular_smooth_muscle_cell",
+        "gallbladder_smooth_muscle_cell",
+        "gallbladder_vessel_vascular_smooth_muscle_cell",
+        "heart_coronary_vascular_smooth_muscle_cell",
+        "hepatic_artery_vascular_smooth_muscle_cell",
+        "larynx_vessel_vascular_smooth_muscle_cell",
+        "mesentery_smooth_muscle_cell",
+        "mesentery_vessel_vascular_smooth_muscle_cell",
+        "myometrial_smooth_muscle_cell",
+        "oral_cavity_smooth_muscle_cell",
+        "oral_cavity_vessel_vascular_smooth_muscle_cell",
+        "ovarian_vessels_vascular_smooth_muscle_cell",
+        "pancreatic_vessel_vascular_smooth_muscle_cell",
+        "pleura_vessel_vascular_smooth_muscle_cell",
+        "portal_smooth_muscle_cell",
+        "portal_vein_vascular_smooth_muscle_cell",
+        "prostatic_smooth_muscle_cell",
+        "pulmonary_vessel_vascular_smooth_muscle_cell",
+        "rectum_smooth_muscle_cell",
+        "rectum_vessel_vascular_smooth_muscle_cell",
+        "renal_artery_vascular_smooth_muscle_cell",
+        "renal_vascular_smooth_muscle_cell",
+        "renal_vein_vascular_smooth_muscle_cell",
+        "small_intestine_smooth_muscle_cell",
+        "small_intestine_vessel_vascular_smooth_muscle_cell",
+        "stomach_smooth_muscle_cell",
+        "stomach_vessel_vascular_smooth_muscle_cell",
+        "testicular_vessels_vascular_smooth_muscle_cell",
+        "thyroid_arteries_vascular_smooth_muscle_cell",
+        "thyroid_vessel_vascular_smooth_muscle_cell",
+        "trachea_vessel_vascular_smooth_muscle_cell",
+        "ureter_smooth_muscle_cell",
+        "ureter_vessel_vascular_smooth_muscle_cell",
+        "urethra_smooth_muscle_cell",
+        "urethra_vessel_vascular_smooth_muscle_cell",
+        "uterine_arteries_vascular_smooth_muscle_cell"
+      ],
+      "merged_source_labels": [
+        "Airway smooth muscle cell",
+        "Myometrial smooth muscle cell",
+        "Portal vascular smooth muscle cell",
+        "Smooth muscle cell",
+        "Vascular smooth muscle cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_spermatogenic_cell": {
+      "label": "Spermatogenic cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "spermatid",
+        "spermatocyte",
+        "spermatogonium"
+      ],
+      "merged_source_labels": [
+        "Spermatid",
+        "Spermatocyte",
+        "Spermatogonium"
+      ],
+      "deduplicated": true
+    },
+    "cell_squamous_epithelial_cell": {
+      "label": "Squamous epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "cervical_squamous_cell",
+        "tonsillar_squamous_cell"
+      ],
+      "merged_source_labels": [
+        "Cervical squamous cell",
+        "Squamous epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_striatal_interneuron": {
+      "label": "Striatal interneuron",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "striatal_interneuron"
+      ],
+      "merged_source_labels": [
+        "Striatal interneuron"
+      ],
+      "deduplicated": true
+    },
+    "cell_stromal_cell": {
+      "label": "Stromal cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "endometrial_stromal_cell",
+        "nodal_support_cell",
+        "ovarian_stromal_cell"
+      ],
+      "merged_source_labels": [
+        "Endometrial stromal cell",
+        "Nodal stromal cell",
+        "Ovarian stromal cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_sustentacular_cell": {
+      "label": "Sustentacular cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "adrenal_medullary_sustentacular_cell"
+      ],
+      "merged_source_labels": [
+        "Sustentacular cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_t_cell": {
+      "label": "T cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "cd4_t_cell",
+        "cd8_t_cell",
+        "immature_thymocyte",
+        "lung_t_cell",
+        "malt_t_cell",
+        "mature_thymocyte",
+        "t_cell_spleen",
+        "t_lymphocyte",
+        "tonsillar_t_cell"
+      ],
+      "merged_source_labels": [
+        "CD4 T cell",
+        "CD8 T cell",
+        "Immature thymocyte",
+        "Mature thymocyte",
+        "T cell",
+        "T lymphocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_tenocyte": {
+      "label": "Tenocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "tendon_fibroblast",
+        "tenocyte"
+      ],
+      "merged_source_labels": [
+        "Tendon fibroblast",
+        "Tenocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_theca_cell": {
+      "label": "Theca cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "theca_cell"
+      ],
+      "merged_source_labels": [
+        "Theca cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_thick_ascending_limb_epithelial_cell": {
+      "label": "Thick ascending limb epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "thick_ascending_limb_cell"
+      ],
+      "merged_source_labels": [
+        "Thick ascending limb epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_thin_limb_epithelial_cell": {
+      "label": "Thin limb epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "thin_limb_cell"
+      ],
+      "merged_source_labels": [
+        "Thin limb epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_thymic_epithelial_cell": {
+      "label": "Thymic epithelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "cortical_thymic_epithelial_cell",
+        "medullary_thymic_epithelial_cell"
+      ],
+      "merged_source_labels": [
+        "Cortical thymic epithelial cell",
+        "Medullary thymic epithelial cell"
+      ],
+      "deduplicated": true
+    },
+    "cell_thyroid_follicular_cell": {
+      "label": "Thyroid follicular cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "thyroid_follicular_cell"
+      ],
+      "merged_source_labels": [
+        "Thyroid follicular cell"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_ectoderm__trophectoderm_associated_lineage": {
+      "label": "Trophectoderm-associated lineage",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_ectoderm__trophectoderm_associated_lineage__placental_trophoblast_lineage": {
+      "label": "Placental trophoblast lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_ectoderm__trophectoderm_associated_lineage__placental_trophoblast_lineage__trophoblast_cells": {
+      "label": "Trophoblast cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_trophoblast_cell": {
+      "label": "Trophoblast cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "cytotrophoblast",
+        "syncytiotrophoblast"
+      ],
+      "merged_source_labels": [
+        "Cytotrophoblast",
+        "Syncytiotrophoblast"
+      ],
+      "deduplicated": true
+    },
+    "cell_type_a_synoviocyte": {
+      "label": "Type A synoviocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "type_a_synoviocyte"
+      ],
+      "merged_source_labels": [
+        "Type A synoviocyte"
+      ],
+      "deduplicated": true
+    },
+    "cell_type_b_synoviocyte": {
+      "label": "Type B synoviocyte",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "type_b_synoviocyte"
+      ],
+      "merged_source_labels": [
+        "Type B synoviocyte"
+      ],
+      "deduplicated": true
+    },
+    "sublineage_endoderm__urogenital_sinus_endoderm": {
+      "label": "Urogenital sinus endoderm",
+      "type": "embryologic_sublineage"
+    },
+    "tissue_lineage_endoderm__urogenital_sinus_endoderm__urothelial_lineage": {
+      "label": "Urothelial lineage",
+      "type": "tissue_lineage"
+    },
+    "adult_lineage_endoderm__urogenital_sinus_endoderm__urothelial_lineage__urothelial_cells": {
+      "label": "Urothelial cells",
+      "type": "adult_cell_lineage"
+    },
+    "cell_urothelial_cell": {
+      "label": "Urothelial cell",
+      "type": "adult_cell_type",
+      "source_ckn_ids": [
+        "bladder_basal_urothelial_cell",
+        "bladder_intermediate_urothelial_cell",
+        "bladder_umbrella_cell",
+        "renal_pelvis_basal_urothelial_cell",
+        "renal_pelvis_umbrella_cell",
+        "ureter_basal_urothelial_cell",
+        "ureter_intermediate_urothelial_cell",
+        "ureter_umbrella_cell",
+        "urethra_basal_urothelial_cell",
+        "urethra_intermediate_urothelial_cell",
+        "urethra_umbrella_cell"
+      ],
+      "merged_source_labels": [
+        "Basal urothelial cell",
+        "Intermediate urothelial cell",
+        "Umbrella cell"
+      ],
+      "deduplicated": true
+    }
+  },
+  "edges": [
+    [
+      "root",
+      "germ_ectoderm"
+    ],
+    [
+      "root",
+      "germ_mesoderm"
+    ],
+    [
+      "root",
+      "germ_endoderm"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__mesenchymal_mesoderm"
+    ],
+    [
+      "sublineage_mesoderm__mesenchymal_mesoderm",
+      "tissue_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage",
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_adipocyte"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__intermediate_coelomic_mesoderm"
+    ],
+    [
+      "sublineage_mesoderm__intermediate_coelomic_mesoderm",
+      "tissue_lineage_mesoderm__intermediate_coelomic_mesoderm__adrenocortical_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__intermediate_coelomic_mesoderm__adrenocortical_lineage",
+      "adult_lineage_mesoderm__intermediate_coelomic_mesoderm__adrenocortical_lineage__steroidogenic_endocrine_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_coelomic_mesoderm__adrenocortical_lineage__steroidogenic_endocrine_cells",
+      "cell_adrenocortical_cell"
+    ],
+    [
+      "germ_endoderm",
+      "sublineage_endoderm__foregut_endoderm"
+    ],
+    [
+      "sublineage_endoderm__foregut_endoderm",
+      "tissue_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage",
+      "adult_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage__airway_and_alveolar_epithelial_cells"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage__airway_and_alveolar_epithelial_cells",
+      "cell_airway_basal_cell"
+    ],
+    [
+      "germ_ectoderm",
+      "sublineage_ectoderm__neuroectoderm"
+    ],
+    [
+      "sublineage_ectoderm__neuroectoderm",
+      "tissue_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage"
+    ],
+    [
+      "tissue_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage",
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_alpha_motor_neuron"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__hemogenic_mesoderm"
+    ],
+    [
+      "sublineage_mesoderm__hemogenic_mesoderm",
+      "tissue_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage",
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_alveolar_macrophage"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage__airway_and_alveolar_epithelial_cells",
+      "cell_alveolar_type_i_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage__airway_and_alveolar_epithelial_cells",
+      "cell_alveolar_type_ii_cell"
+    ],
+    [
+      "germ_ectoderm",
+      "sublineage_ectoderm__surface_ectoderm"
+    ],
+    [
+      "sublineage_ectoderm__surface_ectoderm",
+      "tissue_lineage_ectoderm__surface_ectoderm__oral_ectoderm_rathke_pouch_lineage"
+    ],
+    [
+      "tissue_lineage_ectoderm__surface_ectoderm__oral_ectoderm_rathke_pouch_lineage",
+      "adult_lineage_ectoderm__surface_ectoderm__oral_ectoderm_rathke_pouch_lineage__anterior_pituitary_endocrine_cells"
+    ],
+    [
+      "adult_lineage_ectoderm__surface_ectoderm__oral_ectoderm_rathke_pouch_lineage__anterior_pituitary_endocrine_cells",
+      "cell_anterior_pituitary_endocrine_cell"
+    ],
+    [
+      "sublineage_ectoderm__surface_ectoderm",
+      "tissue_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage"
+    ],
+    [
+      "tissue_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage",
+      "adult_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage__skin_epithelial_adnexal_cells"
+    ],
+    [
+      "adult_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage__skin_epithelial_adnexal_cells",
+      "cell_apocrine_gland_cell"
+    ],
+    [
+      "sublineage_ectoderm__neuroectoderm",
+      "tissue_lineage_ectoderm__neuroectoderm__central_nervous_system_epithelial_meningeal_lineage"
+    ],
+    [
+      "tissue_lineage_ectoderm__neuroectoderm__central_nervous_system_epithelial_meningeal_lineage",
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_epithelial_meningeal_lineage__cns_support_epithelia"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_epithelial_meningeal_lineage__cns_support_epithelia",
+      "cell_arachnoid_barrier_cell"
+    ],
+    [
+      "tissue_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage",
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_glia"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_glia",
+      "cell_astrocyte"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_b_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage__skin_epithelial_adnexal_cells",
+      "cell_basal_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_basophil"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_glia",
+      "cell_bergmann_glia"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__paraxial_mesoderm"
+    ],
+    [
+      "sublineage_mesoderm__paraxial_mesoderm",
+      "tissue_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage",
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells",
+      "cell_bone_lining_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_ca_pyramidal_neuron"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__lateral_plate_mesoderm"
+    ],
+    [
+      "sublineage_mesoderm__lateral_plate_mesoderm",
+      "tissue_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage",
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage__cardiac_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage__cardiac_cells",
+      "cell_cardiac_conduction_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage__cardiac_cells",
+      "cell_cardiac_fibroblast"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__cardiac_lineage__cardiac_cells",
+      "cell_cardiomyocyte"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_cerebellar_granule_neuron"
+    ],
+    [
+      "sublineage_endoderm__foregut_endoderm",
+      "tissue_lineage_endoderm__foregut_endoderm__hepatobiliary_epithelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__foregut_endoderm__hepatobiliary_epithelial_lineage",
+      "adult_lineage_endoderm__foregut_endoderm__hepatobiliary_epithelial_lineage__liver_and_biliary_epithelial_cells"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__hepatobiliary_epithelial_lineage__liver_and_biliary_epithelial_cells",
+      "cell_cholangiocyte"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells",
+      "cell_chondrocyte"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_epithelial_meningeal_lineage__cns_support_epithelia",
+      "cell_choroid_plexus_epithelial_cell"
+    ],
+    [
+      "germ_ectoderm",
+      "sublineage_ectoderm__neural_crest"
+    ],
+    [
+      "sublineage_ectoderm__neural_crest",
+      "tissue_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage"
+    ],
+    [
+      "tissue_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage",
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells"
+    ],
+    [
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells",
+      "cell_chromaffin_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage__airway_and_alveolar_epithelial_cells",
+      "cell_ciliated_airway_epithelial_cell"
+    ],
+    [
+      "germ_endoderm",
+      "sublineage_endoderm__m_llerian_urogenital_epithelial_lineage"
+    ],
+    [
+      "sublineage_endoderm__m_llerian_urogenital_epithelial_lineage",
+      "tissue_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage",
+      "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells"
+    ],
+    [
+      "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells",
+      "cell_ciliated_epithelial_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__respiratory_epithelial_lineage__airway_and_alveolar_epithelial_cells",
+      "cell_club_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_dendritic_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_dentate_granule_cell"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__intermediate_mesoderm"
+    ],
+    [
+      "sublineage_mesoderm__intermediate_mesoderm",
+      "tissue_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage",
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_distal_tubule_epithelial_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_dorsal_horn_interneuron"
+    ],
+    [
+      "adult_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage__skin_epithelial_adnexal_cells",
+      "cell_eccrine_gland_cell"
+    ],
+    [
+      "sublineage_mesoderm__lateral_plate_mesoderm",
+      "tissue_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage",
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage__vascular_wall_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage__vascular_wall_cells",
+      "cell_endothelial_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells",
+      "cell_enteric_glial_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells",
+      "cell_enteric_neuron"
+    ],
+    [
+      "germ_endoderm",
+      "sublineage_endoderm__foregut_midgut_hindgut_endoderm"
+    ],
+    [
+      "sublineage_endoderm__foregut_midgut_hindgut_endoderm",
+      "tissue_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage",
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_enterocyte"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_enteroendocrine_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_eosinophil"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_epicardial_mesothelial_cell"
+    ],
+    [
+      "germ_endoderm",
+      "sublineage_endoderm__general_epithelial_lineage"
+    ],
+    [
+      "sublineage_endoderm__general_epithelial_lineage",
+      "tissue_lineage_endoderm__general_epithelial_lineage__context_dependent_epithelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__general_epithelial_lineage__context_dependent_epithelial_lineage",
+      "adult_lineage_endoderm__general_epithelial_lineage__context_dependent_epithelial_lineage__generic_epithelial_cells"
+    ],
+    [
+      "adult_lineage_endoderm__general_epithelial_lineage__context_dependent_epithelial_lineage__generic_epithelial_cells",
+      "cell_epithelial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_erythrocyte"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_erythroid_precursor"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_excitatory_pyramidal_neuron"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_extraglomerular_mesangial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_fibroblast"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_follicular_dendritic_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_gamma_motor_neuron"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_gastric_chief_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_gastric_parietal_cell"
+    ],
+    [
+      "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells",
+      "cell_glandular_epithelial_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_goblet_cell"
+    ],
+    [
+      "sublineage_mesoderm__intermediate_mesoderm",
+      "tissue_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage",
+      "adult_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage__gonadal_support_steroidogenic_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage__gonadal_support_steroidogenic_cells",
+      "cell_granulosa_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_hematopoietic_stem_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_hepatic_stellate_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__hepatobiliary_epithelial_lineage__liver_and_biliary_epithelial_cells",
+      "cell_hepatocyte"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_hypothalamic_neuron"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_inhibitory_interneuron"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_intercalated_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_interstitial_cell_of_cajal"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_juxtaglomerular_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage__skin_epithelial_adnexal_cells",
+      "cell_keratinocyte"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_kupffer_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_langerhans_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage__gonadal_support_steroidogenic_cells",
+      "cell_leydig_cell"
+    ],
+    [
+      "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells",
+      "cell_luminal_epithelial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage__vascular_wall_cells",
+      "cell_lymphatic_endothelial_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_m_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_macrophage"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_macula_densa_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_mast_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_medium_spiny_neuron"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_megakaryocyte"
+    ],
+    [
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells",
+      "cell_melanocyte"
+    ],
+    [
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells",
+      "cell_merkel_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_mesangial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_mesothelial_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_glia",
+      "cell_microglial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_monocyte"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_motor_neuron"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_mucous_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_myeloid_precursor"
+    ],
+    [
+      "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells",
+      "cell_myoepithelial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_nk_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_neuron"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_neutrophil"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_glia",
+      "cell_oligodendrocyte"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__primordial_germ_cell_associated_lineage"
+    ],
+    [
+      "sublineage_mesoderm__primordial_germ_cell_associated_lineage",
+      "tissue_lineage_mesoderm__primordial_germ_cell_associated_lineage__germ_cell_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__primordial_germ_cell_associated_lineage__germ_cell_lineage",
+      "adult_lineage_mesoderm__primordial_germ_cell_associated_lineage__germ_cell_lineage__germ_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__primordial_germ_cell_associated_lineage__germ_cell_lineage__germ_cells",
+      "cell_oocyte"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells",
+      "cell_osteoblast"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells",
+      "cell_osteoclast"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells",
+      "cell_osteocyte"
+    ],
+    [
+      "sublineage_endoderm__foregut_endoderm",
+      "tissue_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage",
+      "adult_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage__pancreatic_epithelial_endocrine_cells"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage__pancreatic_epithelial_endocrine_cells",
+      "cell_pancreatic_acinar_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage__pancreatic_epithelial_endocrine_cells",
+      "cell_pancreatic_duct_epithelial_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_endoderm__pancreatic_epithelial_lineage__pancreatic_epithelial_endocrine_cells",
+      "cell_pancreatic_endocrine_cell"
+    ],
+    [
+      "adult_lineage_endoderm__foregut_midgut_hindgut_endoderm__gastrointestinal_epithelial_lineage__gastrointestinal_epithelial_cells",
+      "cell_paneth_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells",
+      "cell_parafollicular_c_cell"
+    ],
+    [
+      "germ_endoderm",
+      "sublineage_endoderm__pharyngeal_pouch_endoderm"
+    ],
+    [
+      "sublineage_endoderm__pharyngeal_pouch_endoderm",
+      "tissue_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage",
+      "adult_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage__pharyngeal_pouch_epithelial_cells"
+    ],
+    [
+      "adult_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage__pharyngeal_pouch_epithelial_cells",
+      "cell_parathyroid_chief_cell"
+    ],
+    [
+      "adult_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage__pharyngeal_pouch_epithelial_cells",
+      "cell_parathyroid_oxyphil_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_parietal_epithelial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage__vascular_wall_cells",
+      "cell_pericyte"
+    ],
+    [
+      "germ_mesoderm",
+      "sublineage_mesoderm__context_dependent_mesenchymal_lineage"
+    ],
+    [
+      "sublineage_mesoderm__context_dependent_mesenchymal_lineage",
+      "tissue_lineage_mesoderm__context_dependent_mesenchymal_lineage__other_adult_cell_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__context_dependent_mesenchymal_lineage__other_adult_cell_lineage",
+      "adult_lineage_mesoderm__context_dependent_mesenchymal_lineage__other_adult_cell_lineage__other_adult_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__context_dependent_mesenchymal_lineage__other_adult_cell_lineage__other_adult_cells",
+      "cell_perineurial_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_glia",
+      "cell_pituicyte"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_plasma_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_platelet"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_podocyte"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_preganglionic_autonomic_neuron"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_principal_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_proximal_tubule_epithelial_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_purkinje_cell"
+    ],
+    [
+      "sublineage_mesoderm__paraxial_mesoderm",
+      "tissue_lineage_mesoderm__paraxial_mesoderm__skeletal_muscle_lineage"
+    ],
+    [
+      "tissue_lineage_mesoderm__paraxial_mesoderm__skeletal_muscle_lineage",
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_muscle_lineage__skeletal_muscle_cells"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_muscle_lineage__skeletal_muscle_cells",
+      "cell_satellite_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neural_crest__peripheral_neural_and_pigment_lineage__neural_crest_derived_cells",
+      "cell_schwann_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__surface_ectoderm__epidermal_and_adnexal_lineage__skin_epithelial_adnexal_cells",
+      "cell_sebocyte"
+    ],
+    [
+      "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells",
+      "cell_secretory_epithelial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage__gonadal_support_steroidogenic_cells",
+      "cell_sertoli_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage__vascular_wall_cells",
+      "cell_sinusoidal_endothelial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_muscle_lineage__skeletal_muscle_cells",
+      "cell_skeletal_myofiber"
+    ],
+    [
+      "adult_lineage_mesoderm__lateral_plate_mesoderm__vascular_and_lymphatic_lineage__vascular_wall_cells",
+      "cell_smooth_muscle_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__primordial_germ_cell_associated_lineage__germ_cell_lineage__germ_cells",
+      "cell_spermatogenic_cell"
+    ],
+    [
+      "adult_lineage_endoderm__m_llerian_urogenital_epithelial_lineage__reproductive_epithelial_lineage__reproductive_epithelial_cells",
+      "cell_squamous_epithelial_cell"
+    ],
+    [
+      "adult_lineage_ectoderm__neuroectoderm__central_nervous_system_lineage__cns_neurons",
+      "cell_striatal_interneuron"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_stromal_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage__gonadal_support_steroidogenic_cells",
+      "cell_sustentacular_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__hemogenic_mesoderm__hematopoietic_lineage__blood_and_immune_cells",
+      "cell_t_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__paraxial_mesoderm__skeletal_connective_tissue_lineage__bone_cartilage_and_tendon_cells",
+      "cell_tenocyte"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__gonadal_somatic_lineage__gonadal_support_steroidogenic_cells",
+      "cell_theca_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_thick_ascending_limb_epithelial_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__intermediate_mesoderm__renal_epithelial_and_stromal_lineage__kidney_cells",
+      "cell_thin_limb_epithelial_cell"
+    ],
+    [
+      "adult_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage__pharyngeal_pouch_epithelial_cells",
+      "cell_thymic_epithelial_cell"
+    ],
+    [
+      "adult_lineage_endoderm__pharyngeal_pouch_endoderm__thyroid_parathyroid_and_thymic_epithelial_lineage__pharyngeal_pouch_epithelial_cells",
+      "cell_thyroid_follicular_cell"
+    ],
+    [
+      "germ_ectoderm",
+      "sublineage_ectoderm__trophectoderm_associated_lineage"
+    ],
+    [
+      "sublineage_ectoderm__trophectoderm_associated_lineage",
+      "tissue_lineage_ectoderm__trophectoderm_associated_lineage__placental_trophoblast_lineage"
+    ],
+    [
+      "tissue_lineage_ectoderm__trophectoderm_associated_lineage__placental_trophoblast_lineage",
+      "adult_lineage_ectoderm__trophectoderm_associated_lineage__placental_trophoblast_lineage__trophoblast_cells"
+    ],
+    [
+      "adult_lineage_ectoderm__trophectoderm_associated_lineage__placental_trophoblast_lineage__trophoblast_cells",
+      "cell_trophoblast_cell"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_type_a_synoviocyte"
+    ],
+    [
+      "adult_lineage_mesoderm__mesenchymal_mesoderm__stromal_and_serosal_lineage__mesenchymal_support_cells",
+      "cell_type_b_synoviocyte"
+    ],
+    [
+      "germ_endoderm",
+      "sublineage_endoderm__urogenital_sinus_endoderm"
+    ],
+    [
+      "sublineage_endoderm__urogenital_sinus_endoderm",
+      "tissue_lineage_endoderm__urogenital_sinus_endoderm__urothelial_lineage"
+    ],
+    [
+      "tissue_lineage_endoderm__urogenital_sinus_endoderm__urothelial_lineage",
+      "adult_lineage_endoderm__urogenital_sinus_endoderm__urothelial_lineage__urothelial_cells"
+    ],
+    [
+      "adult_lineage_endoderm__urogenital_sinus_endoderm__urothelial_lineage__urothelial_cells",
+      "cell_urothelial_cell"
+    ]
+  ]
+}
